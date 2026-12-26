@@ -1,4 +1,3 @@
-cat << 'EOF' > ~/mihar-sample-apk/.github/workflows/build-apk.yml
 name: Build Mihar Sample APK
 
 on:
@@ -27,4 +26,4 @@ jobs:
         with:
           name: mihar-sample-maker-apk
           path: bin/*.apk
-EOF
+          
